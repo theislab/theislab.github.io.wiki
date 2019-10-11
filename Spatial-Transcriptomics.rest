@@ -16,6 +16,7 @@ Reviews:
      - `LCM-Seq`_
      - `Slide-Seq`_
      - ST_
+     - `tomo-Seq`_
      - HDST_
      - Visium_
      - ISS_
@@ -23,11 +24,14 @@ Reviews:
      - STARmap_
      - seqFISH_
      - MERFISH_
+     - RNAscope_
+     - HCR_
      - DSP_
    - - Full Name
      - Laser Capture Microscopy Sequencing
      - Slide Sequencing
      - Spatial Transcriptomics
+     - 
      - High-density Spatial Transcriptomics
      - Visium spatial gene expression solution
      - In Situ Sequencing
@@ -35,8 +39,11 @@ Reviews:
      - Spatially-resolved Transcript Amplicon Readout mapping
      - sequential Fluorescence In Situ Hybridization
      - Multiplexed Error-Robust Fluorescence In Situ Hybridization
+     - RNAScope
+     - Hybridization Chain Reaction
      - Digital Spatial Profiling
    - - Tech
+     - Spatial barcodes
      - Spatial barcodes
      - Spatial barcodes
      - Spatial barcodes
@@ -47,8 +54,11 @@ Reviews:
      - In situ sequencing [#star]_
      - Flourescent probes
      - Flourescent probes
+     - Flourescent probes (amplified)
+     - Flourescent probes (amplified)
      - Flourescent probes
    - - Targeted?
+     - No
      - No
      - No
      - No
@@ -60,12 +70,17 @@ Reviews:
      - Yes
      - Yes [#merf]_
      - Yes
+     - Yes
+     - Yes
    - - Resolution
      - Single-Cell
      - Multi-Cell
      - Multi-Cell
+     - Multi-Cell
      - Single-Cell
      - Multi-Cell [#vis]_
+     - Subcellular
+     - Subcellular
      - Subcellular
      - Subcellular
      - Subcellular
@@ -84,16 +99,13 @@ Reviews:
      - 
      - 
      - 
+     - 
+     - 
+     - 
 
-Missing:
+**TODO** Missing TIVA_: In-vivo mRNA capture
 
-`TOMO-Seq`_
-    Similar to ST, but using cryosectioning instead of laser sectioning
-TIVA_
-    In-vivo mRNA capture
-RNAscope_ and HCR_
-    Targeted amplified flourescent probes (RNAscope: “z” probes, HCR: hairpin probes).
-    **TODO**: Why not used instead of seqFISH/MERFISH?
+**TODO**: Why are RNAscope and HCR not used instead of seqFISH/MERFISH?
 
 .. [#star] SNAIL probes amplify signal (compared to MER/seqFISH) and skip reverse transcription (compared to ISS/FISSEQ)
 .. [#merf] Combinatorically near-unlimited probes possible
@@ -102,16 +114,16 @@ RNAscope_ and HCR_
 .. _LCM-Seq: https://www.nature.com/articles/ncomms12139
 .. _Slide-Seq: https://science.sciencemag.org/content/363/6434/1463
 .. _ST: https://science.sciencemag.org/content/353/6294/78.long
+.. _tomo-Seq: https://www.sciencedirect.com/science/article/pii/S0091679X16000078
 .. _HDST: https://www.biorxiv.org/content/10.1101/563338v2
 .. _Visium: https://www.10xgenomics.com/spatial-transcriptomics/
 .. _ISS: https://www.nature.com/articles/nmeth.2563
 .. _FISSEQ: https://science.sciencemag.org/content/343/6177/1360.long
+.. _STARmap: https://science.sciencemag.org/content/361/6400/eaat5691.long
 .. _seqFISH: https://www.nature.com/articles/nmeth.2892
 .. _MERFISH: https://science.sciencemag.org/content/348/6233/aaa6090.long
-.. _STARmap: https://science.sciencemag.org/content/361/6400/eaat5691.long
-.. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
-
-.. _TOMO-Seq: https://www.sciencedirect.com/science/article/pii/S0091679X16000078
-.. _TIVA: https://www.nature.com/articles/nmeth.2804
 .. _RNAscope: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338343/
 .. _HCR: https://dev.biologists.org/content/145/12/dev165753
+.. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
+
+.. _TIVA: https://www.nature.com/articles/nmeth.2804
