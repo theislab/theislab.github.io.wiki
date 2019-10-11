@@ -15,37 +15,37 @@
      - DSP_
    - - Full Name
      - Laser Capture Microscopy Sequencing
-     - Slide sequencing
+     - Slide Sequencing
      - Spatial Transcriptomics
-     - High-density spatial transcriptomics
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
+     - High-density Spatial Transcriptomics
+     - Visium spatial gene expression solution
+     - In Situ Sequencing
+     - Flourescent In Situ Sequencing
+     - sequential Fluorescence In Situ Hybridization
+     - Multiplexed Error-Robust Fluorescence In Situ Hybridization
+     - Digital Spatial Profiling
    - - Tech
-     - Spatial Barcodes
-     - Spatial Barcodes
-     - Spatial Barcodes
-     - Spatial Barcodes
-     - Spatial Barcodes
-     - 
-     - 
-     - 
-     - 
-     - 
+     - Spatial barcodes
+     - Spatial barcodes
+     - Spatial barcodes
+     - Spatial barcodes
+     - Spatial barcodes
+     - In situ sequencing
+     - In situ sequencing
+     - Flourescent probes
+     - Flourescent probes
+     - Flourescent probes
    - - Targeted?
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
+     - No
+     - No
+     - No
+     - No
+     - No
+     - Yes
+     - No
+     - Yes
+     - Yes [#merf]_
+     - Yes
    - - ?
      - 
      - 
@@ -57,6 +57,8 @@
      - 
      - 
      - 
+
+.. [#merf] Combinatorically near-unlimited probes possible
 
 .. _LCM-Seq: https://www.nature.com/articles/ncomms12139
 .. _Slide-Seq: https://science.sciencemag.org/content/363/6434/1463
