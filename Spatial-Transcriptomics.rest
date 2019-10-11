@@ -17,7 +17,7 @@
      - Laser Capture Microscopy Sequencing
      - Slide sequencing
      - Spatial Transcriptomics
-     - 
+     - High-density spatial transcriptomics
      - 
      - 
      - 
@@ -61,10 +61,10 @@
 .. _LCM-Seq: https://www.nature.com/articles/ncomms12139
 .. _Slide-Seq: https://science.sciencemag.org/content/363/6434/1463
 .. _ST: https://science.sciencemag.org/content/353/6294/78.long
-.. _HDST: 
-.. _Visium: 
-.. _ISS: 
-.. _FISSEQ: 
-.. _seqFISH: 
-.. _MERFISH: 
-.. _DSP: 
+.. _HDST: https://www.biorxiv.org/content/10.1101/563338v2
+.. _Visium: https://www.10xgenomics.com/spatial-transcriptomics/
+.. _ISS: https://www.nature.com/articles/nmeth.2563
+.. _FISSEQ: https://science.sciencemag.org/content/343/6177/1360.long
+.. _seqFISH: https://www.nature.com/articles/nmeth.2892
+.. _MERFISH: https://science.sciencemag.org/content/348/6233/aaa6090.long
+.. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
