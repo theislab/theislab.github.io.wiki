@@ -46,6 +46,17 @@
      - Yes
      - Yes [#merf]_
      - Yes
+   - - Resolution
+     - Single-Cell
+     - Multi-Cell
+     - Multi-Cell
+     - Single-Cell
+     - Multi-Cell [#vis]_
+     - Subcellular
+     - Subcellular
+     - Subcellular
+     - Subcellular
+     - Single-Cell
    - - ?
      - 
      - 
@@ -58,7 +69,10 @@
      - 
      - 
 
+Missing: TOMO-Seq, TIVA, RNAscope, HCR, StarMap
+
 .. [#merf] Combinatorically near-unlimited probes possible
+.. [#vis] Not sure here, they don’t quite say
 
 .. _LCM-Seq: https://www.nature.com/articles/ncomms12139
 .. _Slide-Seq: https://science.sciencemag.org/content/363/6434/1463
