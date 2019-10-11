@@ -88,13 +88,12 @@ Reviews:
 Missing:
 
 `TOMO-Seq`_
-    Similat to ST, but using cryosectioning instead of laser sectioning
+    Similar to ST, but using cryosectioning instead of laser sectioning
 TIVA_
     In-vivo mRNA capture
-RNAscope_
-    Targeted amplified flourescent “z” probes
-HCR_
-    Similar to RNAscope but hairpin probes
+RNAscope_ and HCR_
+    Targeted amplified flourescent probes (RNAscope: “z” probes, HCR: hairpin probes).
+    **TODO**: Why not used instead of seqFISH/MERFISH?
 
 .. [#star] SNAIL probes amplify signal (compared to MER/seqFISH) and skip reverse transcription (compared to ISS/FISSEQ)
 .. [#merf] Combinatorically near-unlimited probes possible
