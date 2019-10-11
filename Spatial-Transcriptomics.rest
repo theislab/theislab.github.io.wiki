@@ -10,6 +10,7 @@
      - Visium_
      - ISS_
      - FISSEQ_
+     - STARmap_
      - seqFISH_
      - MERFISH_
      - DSP_
@@ -21,6 +22,7 @@
      - Visium spatial gene expression solution
      - In Situ Sequencing
      - Flourescent In Situ Sequencing
+     - Spatially-resolved Transcript Amplicon Readout mapping
      - sequential Fluorescence In Situ Hybridization
      - Multiplexed Error-Robust Fluorescence In Situ Hybridization
      - Digital Spatial Profiling
@@ -30,6 +32,7 @@
      - Spatial barcodes
      - Spatial barcodes
      - Spatial barcodes
+     - In situ sequencing
      - In situ sequencing
      - In situ sequencing
      - Flourescent probes
@@ -44,6 +47,7 @@
      - Yes
      - No
      - Yes
+     - Yes
      - Yes [#merf]_
      - Yes
    - - Resolution
@@ -52,6 +56,7 @@
      - Multi-Cell
      - Single-Cell
      - Multi-Cell [#vis]_
+     - Subcellular
      - Subcellular
      - Subcellular
      - Subcellular
@@ -68,8 +73,9 @@
      - 
      - 
      - 
+     - 
 
-Missing: TOMO-Seq, TIVA, RNAscope, HCR, StarMap
+Missing: TOMO-Seq, TIVA, RNAscope, HCR
 
 .. [#merf] Combinatorically near-unlimited probes possible
 .. [#vis] Not sure here, they don’t quite say
@@ -83,4 +89,5 @@ Missing: TOMO-Seq, TIVA, RNAscope, HCR, StarMap
 .. _FISSEQ: https://science.sciencemag.org/content/343/6177/1360.long
 .. _seqFISH: https://www.nature.com/articles/nmeth.2892
 .. _MERFISH: https://science.sciencemag.org/content/348/6233/aaa6090.long
+.. _STARmap: https://science.sciencemag.org/content/361/6400/eaat5691.long
 .. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
