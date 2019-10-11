@@ -1,0 +1,68 @@
+.. list-table:: Methods
+   :header-rows: 1
+   :stub-columns: 1
+
+   - - Name
+     - `LCM-Seq`_
+     - `Slide-Seq`_
+     - ST_
+     - HDST_
+     - Visium_
+     - ISS_
+     - FISSEQ_
+     - seqFISH_
+     - MERFISH_
+     - DSP_
+   - - Full Name
+     - Laser Capture Microscopy Sequencing
+     - Slide sequencing
+     - Spatial Transcriptomics
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+   - - Tech
+     - Spatial Barcodes
+     - Spatial Barcodes
+     - Spatial Barcodes
+     - Spatial Barcodes
+     - Spatial Barcodes
+     - 
+     - 
+     - 
+     - 
+     - 
+   - - Targeted?
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+   - - ?
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+     - 
+
+.. _LCM-Seq: https://www.nature.com/articles/ncomms12139
+.. _Slide-Seq: https://science.sciencemag.org/content/363/6434/1463
+.. _ST: https://science.sciencemag.org/content/353/6294/78.long
+.. _HDST: 
+.. _Visium: 
+.. _ISS: 
+.. _FISSEQ: 
+.. _seqFISH: 
+.. _MERFISH: 
+.. _DSP: 
