@@ -34,7 +34,7 @@
      - Spatial barcodes
      - In situ sequencing
      - In situ sequencing
-     - In situ sequencing
+     - In situ sequencing [#star]_
      - Flourescent probes
      - Flourescent probes
      - Flourescent probes
@@ -77,6 +77,7 @@
 
 Missing: TOMO-Seq, TIVA, RNAscope, HCR
 
+.. [#star] SNAIL probes amplify signal (compared to MER/seqFISH) and skip reverse transcription (compared to ISS/FISSEQ)
 .. [#merf] Combinatorically near-unlimited probes possible
 .. [#vis] Not sure here, they don’t quite say
 
