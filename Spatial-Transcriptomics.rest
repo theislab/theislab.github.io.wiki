@@ -1,3 +1,13 @@
+Reviews:
+
+- Gaspar and Ephrussi (2015): |sin|_
+- Strell et al. (2018): |pricas|_
+
+.. _sin: https://onlinelibrary.wiley.com/doi/10.1002/wdev.170
+.. |sin| replace:: *Strength in numbers: quantitative single‐molecule RNA detection assays*
+.. _pricas: https://febs.onlinelibrary.wiley.com/doi/full/10.1111/febs.14435
+.. |pricas| replace:: *Placing RNA in context and space – methods for spatially resolved transcriptomics*
+
 .. list-table:: Methods
    :header-rows: 1
    :stub-columns: 1
@@ -75,7 +85,16 @@
      - 
      - 
 
-Missing: TOMO-Seq, TIVA, RNAscope, HCR
+Missing:
+
+`TOMO-Seq`_
+    Similat to ST, but using cryosectioning instead of laser sectioning
+TIVA_
+    In-vivo mRNA capture
+RNAscope_
+    Targeted amplified flourescent “z” probes
+HCR_
+    Similar to RNAscope but hairpin probes
 
 .. [#star] SNAIL probes amplify signal (compared to MER/seqFISH) and skip reverse transcription (compared to ISS/FISSEQ)
 .. [#merf] Combinatorically near-unlimited probes possible
@@ -92,3 +111,8 @@ Missing: TOMO-Seq, TIVA, RNAscope, HCR
 .. _MERFISH: https://science.sciencemag.org/content/348/6233/aaa6090.long
 .. _STARmap: https://science.sciencemag.org/content/361/6400/eaat5691.long
 .. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
+
+.. _TOMO-Seq: https://www.sciencedirect.com/science/article/pii/S0091679X16000078
+.. _TIVA: https://www.nature.com/articles/nmeth.2804
+.. _RNAscope: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338343/
+.. _HCR: https://dev.biologists.org/content/145/12/dev165753
