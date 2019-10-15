@@ -1,4 +1,5 @@
-Reviews:
+Reviews
+-------
 
 - Gaspar and Ephrussi (2015): |sin|_
 - Strell et al. (2018): |pricas|_
@@ -7,6 +8,9 @@ Reviews:
 .. |sin| replace:: *Strength in numbers: quantitative single‐molecule RNA detection assays*
 .. _pricas: https://febs.onlinelibrary.wiley.com/doi/full/10.1111/febs.14435
 .. |pricas| replace:: *Placing RNA in context and space – methods for spatially resolved transcriptomics*
+
+Methods
+-------
 
 .. list-table:: Methods
    :header-rows: 1
@@ -127,3 +131,12 @@ Reviews:
 .. _DSP: https://www.biorxiv.org/content/10.1101/559021v2
 
 .. _TIVA: https://www.nature.com/articles/nmeth.2804
+
+Combinations & Variations
+-------------------------
+
+- scRNASeq & MERFISH, `Moffitt et al. (2018)`_
+- MERFISH for 10k genes, `Xia et al. (2019)`_
+
+.. _Moffitt et al. (2018): https://science.sciencemag.org/content/362/6416/eaau5324
+.. _Xia et al. (2019): https://www.pnas.org/content/116/39/19490
