@@ -1,2 +1,0 @@
-Moved to https://github.com/theislab/spatial-in-scanpy
-
